@@ -1,0 +1,8 @@
+Ime: Milos
+Prezime: Milosevic
+JMBG: 1111001111111
+Email: losmi@gmail.com
+Datum volontiranja: 2026-02-04
+Smena: jutarnja
+Pozicija: redar
+Datum prijave: 2026-02-03
